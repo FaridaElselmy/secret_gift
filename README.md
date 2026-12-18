@@ -65,7 +65,7 @@ You can also deploy the static files to Vercel or GitHub Pages.
 4. After the fourth submission, all open pages automatically show the group result.
 5. Participants who submitted can close and reopen the same room on the same browser; their browser remembers their participant ID.
 
-## Notes / limitations
+## Notes / limitations---
 - Duplicate matching ignores capitalization, repeated spaces, Unicode compatibility differences, and trailing punctuation. For example, `Coffee Mug` and `coffee mug!` count as the same.
 - Different wording for the same real-world gift (for example, `mug` vs `coffee cup`) will not automatically be recognized as equivalent.
 - If a participant changes their gift before all four entries are in, they can resubmit from the same browser. Once all four have submitted, the room is effectively complete.
