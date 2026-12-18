@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <title>Little Secret — Gift Checker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand-mark">✳</div>
+      <span>LITTLE SECRET</span>
+      <span class="top-note">a gift exchange</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span></span> FOUR FRIENDS · FOUR SURPRISES <span></span></div>
+      <h1>Keep the gift.<br><em>Keep the secret.</em></h1>
+      <p class="intro">Everyone chooses one gift. We'll quietly check that nobody picked the same thing.</p>
+      <div class="gift-art" aria-hidden="true">
+        <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">·</div>
+        <div class="ribbon"></div><div class="present"><div class="lid"></div><div class="bow">∞</div></div>
+      </div>
+    </section>
+
+    <section id="createPanel" class="panel hidden">
+      <div class="step">START A PRIVATE ROOM</div>
+      <h2>Make your group's link</h2>
+      <p class="muted">Create one room, then send its link to the other three people on WhatsApp.</p>
+      <button id="createBtn" class="primary">Create room <span>↗</span></button>
+    </section>
+
+    <section id="joinPanel" class="panel hidden">
+      <div class="step">YOUR SECRET ENTRY</div>
+      <div class="room-line"><span class="live-dot"></span><span id="roomLabel">Private room</span><span class="room-count" id="countLabel">0 / 4 joined</span></div>
+      <h2>What's your gift?</h2>
+      <p class="muted">Enter your name and the one gift you're buying for the other three people.</p>
+      <form id="giftForm">
+        <label for="personName">Your name</label>
+        <input id="personName" maxlength="40" autocomplete="name" placeholder="e.g. Farida" required>
+        <label for="giftName">Your gift idea</label>
+        <input id="giftName" maxlength="100" placeholder="e.g. A cozy blanket" required>
+        <div class="privacy"><span>♧</span><div><b>Your gift is hidden.</b><small>Other people cannot see your entry. The app only checks whether gifts match.</small></div></div>
+        <button id="submitBtn" class="primary" type="submit">Submit my secret <span>↗</span></button>
+      </form>
+      <div id="submitStatus" class="inline-status" aria-live="polite"></div>
+    </section>
+
+    <section id="waitingPanel" class="panel hidden">
+      <div class="waiting-icon">✧</div>
+      <div class="step">ENTRY RECEIVED</div>
+      <h2>Your secret is safely in.</h2>
+      <p class="muted">We're waiting for the other people to submit. You won't be shown their gifts.</p>
+      <div class="progress"><div id="progressFill"></div></div>
+      <div class="progress-caption"><b id="progressText">1 of 4 people submitted</b><span>Keep this page open</span></div>
+      <div class="privacy large"><span>♧</span><div><b>Still completely secret</b><small>No names, gift ideas, or individual choices are revealed.</small></div></div>
+      <button id="shareBtn" class="secondary">Share room on WhatsApp <span>↗</span></button>
+      <button id="refreshBtn" class="text-button">Check again</button>
+    </section>
+
+    <section id="resultPanel" class="panel result hidden">
+      <div id="resultIcon" class="result-icon">✦</div>
+      <div class="step">THE GROUP CHECK IS COMPLETE</div>
+      <h2 id="resultTitle">All clear!</h2>
+      <p id="resultCopy" class="muted">All four gifts are different. The surprises are safe.</p>
+      <div id="resultPill" class="result-pill">4 entries checked · gifts remain secret</div>
+      <p class="fine-print">This page never displays gift names or who chose what.</p>
+    </section>
+
+    <footer>
+      <div class="footer-lock">♧</div>
+      <p>Private by design. Made for your little circle.</p>
+      <span>Only the group result is shared.</span>
+    </footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
