@@ -1,5 +1,4 @@
-// Fill these two values after creating your free Supabase project.
 window.APP_CONFIG = {
-  SUPABASE_URL: "PASTE_YOUR_SUPABASE_PROJECT_URL_HERE",
-  SUPABASE_ANON_KEY: "PASTE_YOUR_SUPABASE_ANON_KEY_HERE"
+  SUPABASE_URL: "https://mkykyxsueawpnwsmpyld.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_ARtp_WPdJ5KCiVRWr3Vnqg_7I1xFJG_"
 };
